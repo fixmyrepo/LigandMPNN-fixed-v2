@@ -116,7 +116,7 @@
   "gpu_type": "T4",
   "setup_script": null,
   "environment_file": null,
-  "repo_install_cmd": null,
+  "repo_install_cmd": "echo 'LigandMPNN setup complete'",
   "special_pip_commands": [
     "pip install triton==2.2.0 --no-build-isolation"
   ],
